@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise!</title>
+    <style>
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #000;
+            font-family: Arial, sans-serif;
+            color: white;
+            overflow: hidden;
+        }
+
+        /* Loading Spinner */
+        #loader {
+            border: 10px solid #f3f3f3;
+            border-top: 10px solid #3498db;
+            border-radius: 50%;
+            width: 80px;
+            height: 80px;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        /* Main Message (Hidden at first) */
+        #message {
+            display: none;
+            font-size: 80px;
+            font-weight: bold;
+            text-align: center;
+            color: red;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="loader"></div>
+    <div id="message">FUCK YOU</div>
+
+    <script>
+        // 3 second por loading bondho hobe ar message ashbe
+        setTimeout(function() {
+            document.getElementById('loader').style.display = 'none';
+            document.getElementById('message').style.display = 'block';
+            document.body.style.backgroundColor = "black"; 
+        }, 3000); // 3000 mane 3 second
+    </script>
+
+</body>
+</html>
